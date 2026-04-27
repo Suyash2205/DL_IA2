@@ -1,0 +1,9 @@
+{
+  "run_name": "run3_optional_finetune",
+  "augment": false,
+  "dropout_rate": 0.15,
+  "learning_rate": 1e-05,
+  "epochs": 4,
+  "fine_tune": true,
+  "warm_start_from": "run2_improved"
+}

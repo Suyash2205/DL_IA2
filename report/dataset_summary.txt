@@ -1,0 +1,17 @@
+Dataset Summary
+===============
+Total images: 869
+Classes: Bird-drop, Clean, Dusty, Electrical-damage, Physical-Damage, Snow-Covered
+
+Class counts:
+- Bird-drop: 191
+- Clean: 193
+- Dusty: 190
+- Electrical-damage: 103
+- Physical-Damage: 69
+- Snow-Covered: 123
+
+Observed challenges:
+- Class imbalance across defect categories.
+- Image quality and background vary due to scraped web images.
+- Visually similar defect patterns can cause class confusion.

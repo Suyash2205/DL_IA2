@@ -1,0 +1,7 @@
+{
+  "run": "run2_improved",
+  "accuracy": 0.7099236641221374,
+  "precision_macro": 0.7804198429198429,
+  "recall_macro": 0.7020367009477718,
+  "f1_macro": 0.7290226622193835
+}

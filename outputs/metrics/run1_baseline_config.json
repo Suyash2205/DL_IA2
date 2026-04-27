@@ -1,0 +1,9 @@
+{
+  "run_name": "run1_baseline",
+  "augment": false,
+  "dropout_rate": 0.2,
+  "learning_rate": 0.001,
+  "epochs": 6,
+  "fine_tune": false,
+  "warm_start_from": null
+}
